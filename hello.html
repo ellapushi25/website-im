@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Altini | Gramsh</title>
+  <meta name="description" content="Restaurant Altini Gramsh – Kuzhinë tradicionale shqiptare, ushqim i freskët dhe ambient modern." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#8b1e1e;
+      --secondary:#c0392b;
+      --dark:#1e1e1e;
+      --light:#f9f9f9;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Poppins',sans-serif;color:#333;background:#fff;line-height:1.6}
+    a{text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:90%;max-width:1200px;margin:auto}
+
+    /* NAV */
+    header{position:fixed;top:0;left:0;width:100%;background:rgba(30,30,30,0.9);z-index:1000}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+    nav h1{color:#fff;font-size:26px;font-weight:700}
+    nav ul{list-style:none;display:flex;gap:25px}
+    nav ul li a{color:#fff;font-weight:500;transition:.3s}
+    nav ul li a:hover{color:var(--secondary)}
+
+    /* HERO */
+    .hero{height:100vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0') center/cover no-repeat;display:flex;align-items:center}
+    .hero-content{color:#fff;max-width:650px}
+    .hero-content h2{font-size:52px;font-weight:700;margin-bottom:20px}
+    .hero-content p{font-size:18px;margin-bottom:30px}
+    .btn{background:var(--secondary);color:#fff;padding:14px 32px;border-radius:30px;font-weight:600;display:inline-block;transition:.3s}
+    .btn:hover{background:#a83225}
+
+    section{padding:90px 0}
+    section h2{text-align:center;font-size:40px;color:var(--primary);margin-bottom:50px}
+
+    /* ABOUT */
+    .about p{max-width:900px;margin:auto;text-align:center;font-size:18px}
+
+    /* MENU */
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+    .menu-card{background:var(--light);padding:30px;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+    .menu-card h3{color:var(--primary);margin-bottom:15px;font-size:22px}
+    .menu-item{display:flex;justify-content:space-between;margin-bottom:10px;font-size:16px}
+    .menu-item span{font-weight:600}
+
+    /* GALLERY */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .gallery img{border-radius:18px;height:230px;object-fit:cover}
+
+    /* CONTACT */
+    .contact{background:var(--dark);color:#fff}
+    .contact-info{text-align:center;font-size:18px}
+    .contact-info p{margin-bottom:10px}
+
+    footer{background:#000;color:#aaa;text-align:center;padding:25px 0}
+
+    @media(max-width:768px){
+      .hero-content h2{font-size:36px}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <h1>Altini</h1>
+      <ul>
+        <li><a href="#home">Kryefaqja</a></li>
+        <li><a href="#about">Rreth Nesh</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Galeria</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <h2>Restaurant Altini</h2>
+      <p>Kuzhinë tradicionale shqiptare, shije autentike dhe mikpritje e ngrohtë në zemër të Gramshit.</p>
+      <a href="#menu" class="btn">Shiko Menunë</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <h2>Rreth Nesh</h2>
+    <p>
+      Restaurant Altini është një restorant familjar në Gramsh, i njohur për ushqimin tradicional shqiptar,
+      përbërësit e freskët lokalë dhe ambientin modern e të rehatshëm. Çdo pjatë përgatitet me përkushtim
+      për t'ju ofruar një eksperiencë unike.
+    </p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="container">
+    <h2>Menu</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <h3>🥩 Mishra në Zgarë</h3>
+        <div class="menu-item">Qengj në zgarë <span>2400 LEK</span></div>
+        <div class="menu-item">Viç në zgarë <span>2400 LEK</span></div>
+        <div class="menu-item">Derr në zgarë <span>1300 LEK</span></div>
+        <div class="menu-item">Mëlçi, veshka & zemër në zgarë <span>1400 LEK / kg</span></div>
+        <div class="menu-item">Mish Fiorentina <span>4000 LEK / kg</span></div>
+        <div class="menu-item">Kokoreç <span>800 LEK</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>🥗 Sallata & Antipasta</h3>
+        <div class="menu-item">Sallatë Mix <span>400 LEK</span></div>
+        <div class="menu-item">Sallatë Fshati <span>350 LEK</span></div>
+        <div class="menu-item">Sallatë Rukola <span>450 LEK</span></div>
+        <div class="menu-item">Turshi Shtëpie <span>300 LEK</span></div>
+        <div class="menu-item">Speca me Djathë <span>350 LEK</span></div>
+        <div class="menu-item">Xaxiq <span>300 LEK</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>🍳 Gatime Tradicionale</h3>
+        <div class="menu-item">Patate të skuqura <span>300 LEK</span></div>
+        <div class="menu-item">Fërgesë me Speca <span>400 LEK</span></div>
+        <div class="menu-item">Fërgesë me Mëlçi <span>500 LEK</span></div>
+        <div class="menu-item">Djathë <span>300 LEK</span></div>
+        <div class="menu-item">Perime Zgare <span>400 LEK</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>🍷 Pije</h3>
+        <div class="menu-item">Verë e Kuqe / e Bardhë <span>1000 LEK / litër</span></div>
+        <div class="menu-item">Birra Korça / Elbar / Bavaria / Peroni <span>200 LEK</span></div>
+        <div class="menu-item">Heineken <span>300 LEK</span></div>
+        <div class="menu-item">Fanta / Bravo / Soda / Cola <span>200 LEK</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <h2>Galeria</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Food">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="Restaurant">
+      <img src="https://images.unsplash.com/photo-1555992336-cbf9b1f2c07b" alt="Dining">
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Kontakt & Vendndodhja</h2>
+    <div class="contact-info">
+      <p>📍 Rruga Rinia, Gramsh</p>
+      <p>📞 +355 69 223 4440</p>
+      <p>⏰ Çdo ditë: 11:00 – 22:00</p>
+
+      <!-- GOOGLE MAPS -->
+      <div style="margin-top:30px">
+        <iframe src="https://www.google.com/maps?q=Restaurant+Altini+Gramsh&output=embed" width="100%" height="350" style="border:0;border-radius:16px" loading="lazy"></iframe>
+      </div>
+
+      <!-- PDF MENU -->
+      <p style="margin-top:20px">
+        📄 <strong>Shkarko Menunë:</strong><br>
+        <a
+        <a href="menu-altini-shqip.pdf" target="_blank">🇦🇱 Menu Shqip (PDF)</a>
+<a href="menu-altini-english.pdf" target="_blank">🇬🇧 Menu English (PDF)</a>
+
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Restaurant Altini – Gramsh</p>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/355692234440?text=Përshëndetje!%20Dua%20të%20rezervoj%20një%20tavolinë%20në%20Restaurant%20Altini." 
+   target="_blank" 
+   style="position:fixed;bottom:25px;right:25px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;box-shadow:0 8px 20px rgba(0,0,0,0.3);z-index:999;">
+   💬
+</a>
+
+</body>
+</html>
